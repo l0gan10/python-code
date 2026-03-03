@@ -11,3 +11,5 @@ print(f"when you multiply {first_number} and {second_number} you get {multiplied
 print(f"when you divide {first_number} and {second_number} you get {divided_numbers}")
 print(f"the exponent of {first_number} and {second_number} you get {exponent_numbers}")
 print("hello")
+print("bye")
+print("paint")
